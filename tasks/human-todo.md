@@ -54,3 +54,7 @@
 - [ ] (2026-11-26) 【最優先】案A・Bの試聴結果を1行で共有(選定 / 見送り / 未生成のいずれでも可)。10-19以降共有なしで滞留中。新曲は今日も追加なし(plans/2026-11-26.md)
 - [ ] (2026-11-26) support.distrokid.com が今回もWebFetch名前解決失敗。ネットワーク許可に suno.com, help.suno.com, support.distrokid.com, support.spotify.com を追加するか、規約本文(Suno商用条件・自分のプランのDL上限、DistroKidのAI開示画面)を確認日・版付きで記録
 - [ ] (2026-11-26) DistroKidのAI検出(ACRCloud)タグの有無をヘルプ/アップロード画面で確認(単一ソース報道・未確認)。Sunoの無料プランDL可否は報道間で不一致のため公式で確認
+- [ ] (2026-11-29) 【最優先】案A(production/2026-10-18-夜明けのアクセル/)だけでも試聴して1行で結果を共有(選定 / 見送り / 未生成)。10-19以降共有なしで滞留中。新曲は今日も追加なし(plans/2026-11-29.md)
+- [ ] (2026-11-29) 12-06 を目安に、なお共有がなければ「制作の休止」か「週次運用への切替」かを判断して連絡(plans/2026-11-29.md の提案、運用判断)
+- [ ] (2026-11-29) support.distrokid.com が今回もWebFetch名前解決失敗。ネットワーク許可に suno.com, help.suno.com, support.distrokid.com, support.spotify.com, www.phileweb.com を追加するか、規約本文(Suno商用条件・自分のプランのDL上限、DistroKidのAI開示画面・AI検出タグの有無)を確認日・版付きで記録
+- [ ] (2026-11-29) (任意)12-01 のSuno関連Apple召喚状審問の結果、mora 11/25・12/02付ランキングの目視確認(いずれも二次情報・未確認)
