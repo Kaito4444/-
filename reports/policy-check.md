@@ -81,3 +81,6 @@
 - 公式本文は今回も未取得(support.distrokid.com は WebFetch で ENOTFOUND)。新規の確認事項なし。
 - 以下は二次情報・未確認(research/2026-11-29.md 参照): DistroKid の ACRCloud による「AI生成の可能性」タグ(単一ソース・URL未特定)/ UMG v. DistroKid(続報なし)/ Suno のDL上限(Free通算7曲・Pro月20曲、Premierの扱いは報道間で不一致。11-25の「DLは有料限定」は訂正候補)。
 - 公式で確認し次第、確認日・版付きで更新すること。
+
+## 2026-12-01 追記
+- 新規の公式確認なし。公式本文は未取得(support.distrokid.com は名前解決失敗)。research/2026-12-01.md の内容は二次情報・未確認。

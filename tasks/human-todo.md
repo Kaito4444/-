@@ -58,3 +58,7 @@
 - [ ] (2026-11-29) 12-06 を目安に、なお共有がなければ「制作の休止」か「週次運用への切替」かを判断して連絡(plans/2026-11-29.md の提案、運用判断)
 - [ ] (2026-11-29) support.distrokid.com が今回もWebFetch名前解決失敗。ネットワーク許可に suno.com, help.suno.com, support.distrokid.com, support.spotify.com, www.phileweb.com を追加するか、規約本文(Suno商用条件・自分のプランのDL上限、DistroKidのAI開示画面・AI検出タグの有無)を確認日・版付きで記録
 - [ ] (2026-11-29) (任意)12-01 のSuno関連Apple召喚状審問の結果、mora 11/25・12/02付ランキングの目視確認(いずれも二次情報・未確認)
+- [ ] (2026-12-01) 【最優先】案A(production/2026-10-18-夜明けのアクセル/)だけでも試聴して1行で結果を共有(選定 / 見送り / 未生成)。10-19以降共有なしで滞留中。新曲は今日も追加なし(plans/2026-12-01.md)
+- [ ] (2026-12-01) 12-06 を目安に、共有がなければ「制作の休止」か「週次運用への切替」かを判断して連絡(重複依頼の積み上がりを避けるため)
+- [ ] (2026-12-01) support.distrokid.com が今回もWebFetch名前解決失敗。ネットワーク許可に suno.com, help.suno.com, support.distrokid.com, support.spotify.com を追加するか、規約本文(Suno商用条件・DL上限、DistroKidのAI開示画面・AI検出タグの有無)を確認日・版付きで記録
+- [ ] (2026-12-01) (任意)Suno関連Apple召喚状の審問結果、djmagのGEMA対Suno記事(本文未取得)、UMG/Sony追加申立てを一次情報(裁判所記録・公式)で確認
