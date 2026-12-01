@@ -81,3 +81,11 @@
 - 公式本文は今回も未取得(support.distrokid.com は WebFetch で ENOTFOUND)。新規の確認事項なし。
 - 以下は二次情報・未確認(research/2026-11-29.md 参照): DistroKid の ACRCloud による「AI生成の可能性」タグ(単一ソース・URL未特定)/ UMG v. DistroKid(続報なし)/ Suno のDL上限(Free通算7曲・Pro月20曲、Premierの扱いは報道間で不一致。11-25の「DLは有料限定」は訂正候補)。
 - 公式で確認し次第、確認日・版付きで更新すること。
+
+## 追記 2026-12-02
+- 公式本文は今回も未取得(www.phileweb.com は WebFetch で ENOTFOUND。DistroKid/Suno/Spotify公式は今回試行せず、前回まで不可のため未確認のまま)。新規の規約確認なし。詳細は research/2026-12-02.md。以下はすべて二次情報・未確認。
+- DistroKid: 12月の方針変更報道なし。ACRCloudタグ説は引き続き裏付けなし。
+- Suno訴訟: 12-01のApple召喚状審問(別件 5:26-mc-80303、北カリフォルニア)の結果は報道未確認。Apple申立日は報道間で 10/13 と 10/27 の不一致あり。
+- Suno規約(再確認のみ): 有料購読中の生成分のみ商用権、無料プラン生成分は商用不可との要約(https://www.musicinafrica.net/magazine/suno-adjusts-ai-music-ownership-terms-after-warner-music-partnership )。
+- Spotify: 新規AI方針の報道なし。
+- 運用への影響なし。
