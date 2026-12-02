@@ -89,3 +89,10 @@
 - Suno規約(再確認のみ): 有料購読中の生成分のみ商用権、無料プラン生成分は商用不可との要約(https://www.musicinafrica.net/magazine/suno-adjusts-ai-music-ownership-terms-after-warner-music-partnership )。
 - Spotify: 新規AI方針の報道なし。
 - 運用への影響なし。
+
+## 2026-12-03
+- 公式本文は取得不可で、新規の規約確認はなし(公式本文は未確認のまま)。詳細は research/2026-12-03.md。以下はすべて二次情報・未確認。
+- Apple召喚状の事件番号表記が報道間で割れている: 「3:26-MC-80303-VKD」と「5:26-mc-80303」(12-02記載)。どちらが正しいか未確認。docket原文での確認が必要。
+- ある比較表が「DistroKidは部分生成を含めAI不可」としているが、DistroKidはAI楽曲を受け付け、AI開示の仕組みがあるとする多数の記事と矛盾する。外れ値として採用せず、未確認。
+- 確認候補(本文は未読): https://newsroom.spotify.com/2025-09-25/spotify-strengthens-ai-protections/
+- 運用への影響なし。
