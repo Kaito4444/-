@@ -96,3 +96,18 @@
 - ある比較表が「DistroKidは部分生成を含めAI不可」としているが、DistroKidはAI楽曲を受け付け、AI開示の仕組みがあるとする多数の記事と矛盾する。外れ値として採用せず、未確認。
 - 確認候補(本文は未読): https://newsroom.spotify.com/2025-09-25/spotify-strengthens-ai-protections/
 - 運用への影響なし。
+
+## 2026-12-04
+- 公式本文は今回も取得不可(musicbusinessworldwide.com / suno.com / www.phileweb.com が WebFetch で ENOTFOUND、各1回のみ)。新規の規約確認はなし(公式本文は未確認のまま)。詳細は research/2026-12-04.md。以下はすべて二次情報(検索要約)・未確認。
+- Suno利用規約(最終改定 2026-08-10 / 発効 2026-09-03とする要約): 次の記述があるが原文未確認。
+  - Sunoの正規ダウンロード経路外での出力取得を禁止。
+  - サブスク階層・DL許可を示す指紋/透かし/メタデータを付与する権利を留保。
+  - ユーザー投稿でのモデル学習利用に追加許可不要。
+  - Remix の商用利用は許可されないとする第三者ページあり(Suno非公式、未確認)。
+  - 出典候補: https://suno.com/terms-september-2026 , https://suno.com/legal/terms , https://www.musicbusinessworldwide.com/suno-limits-subscribers-downloads-per-month/
+- Suno v6: WMG・BMG・Believeとの提携で発表、ライセンス楽曲で学習との報道(発表日未確認)。 https://musicbusinessworldwide.com/suno-v6-ai-music-models-launch-in-partnership-with-wmg-bmg-and-believe
+- Apple召喚状: 12-01審問の結果は報道未確認。「マサチューセッツへ移送」との要約があり12/01審問と整合しない。docket番号は「5:26-mc-80303-VKD」(今回の要約)と「3:26-MC-80303」(12-03記載)で表記が割れたまま。どれが現状・正しい表記かは未確認。
+- DistroKid: 12月の方針変更報道なし。「DistroKidにAI検出ソフトあり」は第三者サイトの主張で未確認。UMG v. DistroKid は続報なし。
+- Spotify: 12月の新方針は見つからず(2025-09-25方針は上記のとおり二次情報)。
+- GEMA v. Suno の判決: 確認できず(未確認)。
+- 運用への影響: 方針変更なし。ジャンル用語のみのプロンプト、正直なAI開示、週1〜2曲までの厳選、検出回避や透かし除去の加工はしない。Suno規約(透かし/メタデータ、DL経路、商用条件、Remix、学習利用)は、人が原文を確認日・版付きで記録するまで「未確認」扱い(tasks/human-todo.md の 2026-12-04 項目)。
