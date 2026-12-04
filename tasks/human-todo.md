@@ -66,3 +66,7 @@
 - [ ] (2026-12-03) 12-06 を目安に、なお共有がなければ「制作の休止」か「週次運用への切替」かを判断して連絡
 - [ ] (2026-12-03) 規約確認: ネットワーク許可に www.digitalmusicnews.com, dengekionline.com, www.phileweb.com, support.distrokid.com, help.suno.com, support.spotify.com を追加するか、Sunoの商用条件・自プランのDL上限、DistroKidのAI開示画面・AI検出タグの有無を確認日・版付きで記録
 - [ ] (2026-12-03) (任意)12-01 Apple召喚状審問の結果と事件番号表記(3:26-MC-80303-VKD / 5:26-mc-80303 が不一致)、mora 11/25・12/02付ランキングを公式・裁判所記録で確認
+- [ ] (2026-12-05) 【最優先】案A(production/2026-10-18-夜明けのアクセル/)の試聴結果を1行で共有(選定 / 見送り / 未生成)。10-19以降共有なしで滞留中。新曲は今日も追加なし(plans/2026-12-05.md)
+- [ ] (2026-12-05) 12-06(日)が休止/週次化の判断目安。連絡がなければ plans/2026-12-05.md の案どおり、12-07(月)から週次運用(月曜5時JST)を既定にする。休止にしたい場合は明示的に指示
+- [ ] (2026-12-05) 規約確認: ネットワーク許可に newsroom.spotify.com, www.phileweb.com, support.distrokid.com, help.suno.com, support.spotify.com を追加するか、Suno商用条件・自プランのDL上限、DistroKidのAI開示画面を確認日・版付きで記録
+- [ ] (2026-12-05) (任意)Spotify for Artists の「AI Persona」表示設定の有無・適用条件を公式で確認(二次情報のみ・未確認)。12-01 Suno/Apple審問の結果は裁判所記録で確認
