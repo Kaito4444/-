@@ -66,3 +66,7 @@
 - [ ] (2026-12-03) 12-06 を目安に、なお共有がなければ「制作の休止」か「週次運用への切替」かを判断して連絡
 - [ ] (2026-12-03) 規約確認: ネットワーク許可に www.digitalmusicnews.com, dengekionline.com, www.phileweb.com, support.distrokid.com, help.suno.com, support.spotify.com を追加するか、Sunoの商用条件・自プランのDL上限、DistroKidのAI開示画面・AI検出タグの有無を確認日・版付きで記録
 - [ ] (2026-12-03) (任意)12-01 Apple召喚状審問の結果と事件番号表記(3:26-MC-80303-VKD / 5:26-mc-80303 が不一致)、mora 11/25・12/02付ランキングを公式・裁判所記録で確認
+- [ ] (2026-12-06) 【運用判断・最優先】12-06の目安日に到達。plannerの推奨は「週次運用への切替」(週1回の企画・判断、制作は試聴結果が共有された週のみ最大1曲)。「週次」か「休止」かを1行で返答。返答まで週次を暫定運用(plans/2026-12-06.md)
+- [ ] (2026-12-06) 案A(production/2026-10-18-夜明けのアクセル/)の試聴結果を1行で共有(選定 / 見送り / 未生成)。10-19以降共有なし。新曲は今日も追加なし
+- [ ] (2026-12-06) 規約確認: ネットワーク許可に www.digitalmusicnews.com, www.phileweb.com, dengekionline.com, support.distrokid.com, help.suno.com, support.spotify.com を追加するか、Sunoの商用条件・自プランのDL上限、DistroKidのAI開示画面を確認日・版付きで記録(research/2026-12-06.md は全て二次情報・未確認)
+- [ ] (2026-12-06) (任意)12-01 Apple召喚状審問の結果と事件番号表記(3:26-mc-80303-VKD / 5:26-mc-80303 の不一致)をCourtListener等で確認
