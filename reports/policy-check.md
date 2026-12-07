@@ -96,3 +96,13 @@
 - ある比較表が「DistroKidは部分生成を含めAI不可」としているが、DistroKidはAI楽曲を受け付け、AI開示の仕組みがあるとする多数の記事と矛盾する。外れ値として採用せず、未確認。
 - 確認候補(本文は未読): https://newsroom.spotify.com/2025-09-25/spotify-strengthens-ai-protections/
 - 運用への影響なし。
+
+## 2026-12-08 (確認日: 2026-12-08 JST。実行環境の日付表示は 2026-12-07)
+- 一次情報は未取得・未確認。今回の WebFetch は www.phileweb.com と mubert.com が ENOTFOUND(各1回のみ)。DistroKid/Suno/Spotify の公式本文は今回試行せず、前回まで不可のため未確認のまま。以下はすべて二次情報(検索要約)で、詳細は research/2026-12-08.md。
+- DistroKid: 12月の方針変更報道は見つからず(未確認)。従来どおり、権利保有ならAI可、AI Credits で開示、なりすまし・侵害・スパム不可との要約。AI Credits が必須かは未確認。 https://www.digitalmusicnews.com/2026/05/14/distrokid-ai-credit-disclosure-what-it-looks-like/ , https://dynamoi.com/learn/faqs/does-distrokid-accept-ai-music
+- UMG v. DistroKid: DistroKid が 12/04 に却下を申立、「UMGが特定したのは数千万リリースのうち5トラックのみ」と主張との報道。出典は Mubert ブログで、原文(Hollywood Reporter)は未確認。UMGの応答期限(2027年1月中旬)、再抗弁(2月上旬)も同ブログのみで未確認。判決・和解なし。訴状側は「明示されたAI音楽の配信自体を問うものではない」とする(二次情報)。 https://mubert.com/blog/distrokid-umg-lawsuit-motion-to-dismiss , https://www.digitalmusicnews.com/2026/09/15/universal-music-distrokid-lawsuit/ , https://www.musicbusinessworldwide.com/files/2026/09/Stamped-Complaint-UMG-DistroKid.pdf
+- Apple召喚状(Suno訴訟): 12-01審問の結果は報道未確認。「11/04に申立がマサチューセッツへ移送」とする記述があるが日付が混在し矛盾、移送の有無は未確認。docket番号の表記割れ(5:26-mc-80303 / 3:26-MC-80303)も未解決。 https://www.digitalmusicnews.com/2026/11/04/suno-apple-subpoena-opposition/ , https://musicbusinessworldwide.com/suno-fights-to-make-apple-testify-on-whether-apple-music-could-survive-without-umg-and-sony-claiming-the-majors-use-their-catalogs-as-a-cudgel-to-win-anti-ai-concessions/
+- Spotify: 12月の新規方針なし。AIクレジット開示は任意/ベータ、スパムフィルタ・なりすまし規制との要約(二次情報)。公式本文は未確認。 https://newsroom.spotify.com/2025-09-25/spotify-strengthens-ai-protections/ , https://digitalmusicnews.com/2026/03/06/ai-rules-at-major-streaming-platforms
+- Suno: 12月の方針変更報道なし。9/3のDL枠組み変更は配信側規約を自動で変えるものではないとのガイド記述(二次情報)。商用条件・DL上限は公式未確認のまま、人が自プランで確認する。 https://jackrighteous.com/ja/blogs/guides-using-suno-ai-music-creation/distribute-suno-music-after-september-3-spotify-distrokid-youtube
+- 他社比較(TuneCoreは許諾データ学習モデルのみ、CD Babyは一部AIトラックも不可との記述)は二次情報・未確認。DistroKid利用のため参考のみ。
+- 運用への影響なし: ジャンル用語のみのプロンプト、正直なAI開示、週1〜2曲までの厳選、検出回避の加工をしない方針を維持。却下申立の報道を理由にした方針変更や急ぎのアップロードはしない。
