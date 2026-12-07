@@ -66,3 +66,6 @@
 - [ ] (2026-12-03) 12-06 を目安に、なお共有がなければ「制作の休止」か「週次運用への切替」かを判断して連絡
 - [ ] (2026-12-03) 規約確認: ネットワーク許可に www.digitalmusicnews.com, dengekionline.com, www.phileweb.com, support.distrokid.com, help.suno.com, support.spotify.com を追加するか、Sunoの商用条件・自プランのDL上限、DistroKidのAI開示画面・AI検出タグの有無を確認日・版付きで記録
 - [ ] (2026-12-03) (任意)12-01 Apple召喚状審問の結果と事件番号表記(3:26-MC-80303-VKD / 5:26-mc-80303 が不一致)、mora 11/25・12/02付ランキングを公式・裁判所記録で確認
+- [ ] (2026-12-08) 【最優先】運用の判断を1行で連絡: 「週次運用に切替(planner推奨)」/「休止」/「現行の毎日運用を継続」。12-06の期限を過ぎたが連絡なし。無回答では切り替わらない(plans/2026-12-08.md)
+- [ ] (2026-12-08) 案A(production/2026-10-18-夜明けのアクセル/)の試聴結果を1行で共有(選定 / 見送り / 未生成)。新曲は今日も追加なし
+- [ ] (2026-12-08) 規約確認: ネットワーク許可に www.phileweb.com, mubert.com, www.digitalmusicnews.com, support.distrokid.com, help.suno.com, support.spotify.com を追加するか、Suno商用条件・DL上限、DistroKidのAI開示画面を確認日・版付きで記録。(任意)UMG v. DistroKid の却下申立(12-04、Mubert経由の二次情報)を原文で確認
