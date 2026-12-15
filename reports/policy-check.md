@@ -96,3 +96,15 @@
 - ある比較表が「DistroKidは部分生成を含めAI不可」としているが、DistroKidはAI楽曲を受け付け、AI開示の仕組みがあるとする多数の記事と矛盾する。外れ値として採用せず、未確認。
 - 確認候補(本文は未読): https://newsroom.spotify.com/2025-09-25/spotify-strengthens-ai-protections/
 - 運用への影響なし。
+
+## 追記 2026-12-16 (確認日: 2026-12-16。公式本文・一次情報の本文は未読。以下はすべて二次情報・未確認。詳細は research/2026-12-16.md)
+- 今回の WebFetch は www.phileweb.com, mubert.com, www.justiz.bayern.de が ENOTFOUND。公式の規約ページ・裁判所文書は読めていない。
+- GEMA v. Suno(二次情報・未確認): LG München I が 2026-07-31(Az. 42 O 763/25)に GEMA 側を概ね認容したとの検索要約。TDM例外(§44b UrhG)とフェアユースを否定、差止と損害賠償(額は未定)。一審・非確定で、Suno は控訴を含め検討と表明との報道。報道間で細部(裁判長名など)が異なり、判決原文は未読。控訴の有無・その後も未確認。
+  - 一次(裁判所プレス、本文未読): https://www.justiz.bayern.de/gerichte-und-behoerden/landgericht/muenchen-1/presse/2026/16.php
+  - 二次: https://www.lto.de/recht/hintergruende/h/landgericht-muenchen-i-gema-suno-ki-modell-training-songs-musikkomposition-urheberrechte?r=rss , https://www.zdfheute.de/panorama/musik-gema-ki-suno-100.html , https://de.euronews.com/kultur/2026/08/05/gestohlenes-geistiges-eigentum-deutsches-gericht-sieht-ki-musikdienst-suno-im-rechtsbruch
+- UMG v. DistroKid(二次情報・未確認): DistroKid が 2026-12-04 に棄却申立をしたとの報道(「問題トラックは数千万リリース中5件」等の主張)。出典は Mubert ブログ中心で、他紙での裏付けは未確認。UMGの応答期限は2027年1月中旬、reply は2月上旬との記述も二次情報で未確認。裁定は見つからず。UMG側は「明示されたAI音楽の配信そのものを争う訴訟ではない」との説明(二次情報)。
+  - https://mubert.com/blog/distrokid-umg-lawsuit-motion-to-dismiss (WebFetch不可、検索要約のみ)
+  - https://www.musicbusinessworldwide.com/universal-music-group-sues-distrokid/
+  - https://www.musicbusinessworldwide.com/files/2026/09/Stamped-Complaint-UMG-DistroKid.pdf (訴状。本文未読)
+- DistroKid: 12月付の方針変更報道なし。11月付の報道として、Suno訴訟の召喚状がDistroKidにAI予測モデルでAI判定した月間トラック数を尋ねているとの記述あり(原文未確認)。
+- 運用への影響なし: 両件は非確定・未確認のため、これを理由とした停止や急ぎのアップロードはしない。ジャンル用語のみのプロンプト、正直なAI開示、週1〜2曲までの厳選、検出回避の加工をしない方針を維持。Suno生成物の商用利用リスクとして、人が公式本文・docketを確認し次第、確認日・版付きで更新する。

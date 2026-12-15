@@ -69,3 +69,4 @@
 - [ ] (2026-12-09) 【最優先】案A(production/2026-10-18-夜明けのアクセル/)の試聴結果を1行で共有(選定 / 見送り / 未生成)。10-19以降共有なし(plans/2026-12-09.md)
 - [ ] (2026-12-09) 【判断】plansの推奨「週次運用(毎週水曜更新、再開条件あり)」を承認、または「休止」「日次継続」を指示。返答がなければ週次運用で進める
 - [ ] (2026-12-09) 規約確認: ネットワーク許可に www.phileweb.com, www.digitalmusicnews.com, dengekionline.com, support.distrokid.com, help.suno.com, support.spotify.com を追加、またはSuno商用条件・DistroKidのAI開示画面を確認日付きで記録
+- [ ] (2026-12-16) 週次定例。12-09の3項目(案Aの試聴結果を1行共有/週次運用の承認or指示/規約確認orネットワーク許可)は未完了のまま有効。返答がなければ週次運用を継続(次回12-23)。(任意)UMG v. DistroKid・Apple召喚状のdocket確認(research/2026-12-16.md、いずれも二次情報)
